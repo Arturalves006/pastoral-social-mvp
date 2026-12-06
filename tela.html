@@ -1,1 +1,44 @@
-<h1>Pastoral Social</h1>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pastoral Social — Gestão de Cestas Básicas</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; margin: 24px; background: #f4f6f8; color: #1a1a1a; font-size: 16px; }
+    body.alto-contraste { background: #000000; color: #ffff00; }
+    .topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    button { padding: 12px 18px; font-size: 1em; font-weight: bold; cursor: pointer; border-radius: 6px; border: 2px solid #0b5ed7; background: #0b5ed7; color: #fff; }
+    body.alto-contraste button { background: #ffff00; color: #000000; border-color: #ffffff; }
+    .card { background: #fff; padding: 16px; border-radius: 8px; margin-bottom: 16px; border: 1px solid #ccc; }
+    body.alto-contraste .card { background: #111111; border: 2px solid #ffff00; }
+    .alerta { background: #fff3cd; color: #664d03; padding: 12px; border-radius: 6px; font-weight: bold; margin-top: 10px; }
+    body.alto-contraste .alerta { background: #000; color: #00ffff; border: 2px solid #00ffff; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #999; padding: 10px; text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="topo">
+    <h1>Pastoral Social — Controle de Cestas Básicas</h1>
+    <div>
+      <button onclick="document.body.classList.toggle('alto-contraste')">Alto Contraste</button>
+      <button onclick="document.body.style.fontSize='20px'">Fonte Grande (A+)</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Resumo Mensal (Dezembro/2026)</h2>
+    <p><strong>Famílias Cadastradas:</strong> 42 | <strong>Cestas Entregues no Mês:</strong> 28 | <strong>Saldo em Estoque:</strong> 22 cestas</p>
+  </div>
+
+  <div class="card">
+    <h2>Registro de Entrega e Validação</h2>
+    <table>
+      <tr><th>Família</th><th>CPF</th><th>Moradores</th><th>Status Dez/2026</th></tr>
+      <tr><td>Maria Aparecida Silva</td><td>***.458.911-**</td><td>5 pessoas</td><td>Entregue em 05/12/2026</td></tr>
+      <tr><td>José Carlos Pereira</td><td>***.712.304-**</td><td>4 pessoas</td><td>Apta para retirada</td></tr>
+    </table>
+    <div class="alerta" role="alert">Bloqueio Ativo: A família de Maria Aparecida Silva já recebeu cesta em Dezembro/2026.</div>
+  </div>
+</body>
+</html>
